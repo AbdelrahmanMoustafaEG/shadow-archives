@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أرشيف الظلال | Shadows Archives</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>أرشيف الظلال</h1>
+        <p class="subtitle">Shadows Archives — حكايات لا تُقال في النور</p>
+      </div>
+      <button id="themeToggle" class="btn-theme" type="button" aria-label="تبديل المظهر">
+        وضع نهاري
+      </button>
+    </div>
+  </header>
+
+  <nav class="filters container" aria-label="تصنيفات القصص">
+    <button class="filter-btn active" data-category="all">الكل</button>
+    <button class="filter-btn" data-category="غموض">غموض</button>
+    <button class="filter-btn" data-category="قصص قصيرة">قصص قصيرة</button>
+    <button class="filter-btn" data-category="خيال">خيال</button>
+  </nav>
+
+  <main class="container">
+    <section id="storiesGrid" class="stories-grid"></section>
+  </main>
+
+  <div id="readerModal" class="modal" hidden>
+    <div class="modal-backdrop" id="closeBackdrop"></div>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <span id="modalCategory" class="badge"></span>
+        <button id="closeModal" class="btn-close" type="button" aria-label="إغلاق">✕</button>
+      </div>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody" class="modal-body"></div>
+    </article>
+  </div>
+
+  <footer class="site-footer container">
+    <p>© 2026 أرشيف الظلال (Shadows Archives) — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
